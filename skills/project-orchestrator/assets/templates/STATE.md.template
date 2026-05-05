@@ -1,0 +1,32 @@
+# State
+
+> Caveman-style fact sheet. Bullets, not prose. Append per-task sections under "Capabilities" as tasks complete. Compact when this file exceeds ~300 lines.
+
+## Stack
+
+[Filled during bootstrap. Stable. Sub-agents see this in architecture excerpts but the canonical version lives here.]
+
+## Conventions
+
+[Filled during bootstrap. Stable. The cross-cutting rules from ARCHITECTURE.md, restated as facts.]
+
+## Capabilities
+
+[Grows as tasks complete. One subsection per task, caveman bullets.]
+
+<!--
+### Task 001 — [title]
+- [fact]
+- [fact]
+
+### Task 002 — [title]
+- [fact]
+-->
+
+## Considered but deferred
+
+[Architectural suggestions from sub-agents that the user chose not to act on. Keep here so future sessions don't re-propose them.]
+
+## Open issues
+
+[Bugs found but not yet fixed. Move to TASKS.md when they're scheduled.]

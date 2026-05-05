@@ -1,0 +1,67 @@
+# Architecture
+
+> Replace each placeholder in `[brackets]`. Keep this document under 200 lines. Sub-agents read excerpts of it; verbose architecture documents become unread architecture documents.
+
+## Product
+
+[One sentence. What is this thing for and who uses it.]
+
+## Stack
+
+- Language: [e.g., Go 1.22, TypeScript 5.4, Python 3.12]
+- Runtime: [Node, browser, single binary, Lambda, ...]
+- Key dependencies: [list 2–6, no kitchen sinks]
+- Out of scope: [things explicitly not included in v1]
+
+## Structure
+
+[A directory tree at the directory level — not down to every file.]
+
+```
+src/
+├── lib/        — pure utility modules, no framework imports
+├── components/ — UI components (if applicable)
+├── pages/      — route handlers (if applicable)
+└── ...
+```
+
+[2–4 sentences explaining the layering rationale.]
+
+## Conventions
+
+[List the cross-cutting rules sub-agents must follow.]
+
+- **Errors:** [how errors flow — exceptions, Result types, error codes, ...]
+- **Logging:** [logger of choice, level convention, structured/unstructured]
+- **Configuration:** [where config lives, how it's loaded, hot-reload or no]
+- **Naming:** [snake_case / camelCase / kebab-case for files; PascalCase for types; etc.]
+- **Tests:** [where tests live, naming, framework]
+- **Async / concurrency model:** [channels / promises / async-await / threads]
+
+## Subsystems
+
+[For each major subsystem, a short section. Keep each to 5–15 lines.]
+
+### [Subsystem A]
+
+- Files: [paths]
+- Responsibility: [what it does]
+- Key types/interfaces: [exported shapes other subsystems consume]
+- Notable constraints: [anything non-obvious]
+
+### [Subsystem B]
+
+[same shape]
+
+## Out of scope for v1
+
+- [Thing 1]
+- [Thing 2]
+
+## Open questions
+
+- [Decisions deferred until a task forces them]
+
+---
+
+*This document is the contract. If a task reveals it's wrong, stop and amend it deliberately — don't let sub-agents change the architecture by side effect.*

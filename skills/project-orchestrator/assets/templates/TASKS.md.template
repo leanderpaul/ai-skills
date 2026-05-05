@@ -1,0 +1,28 @@
+# Tasks
+
+> Format per task:
+> ```
+> ## {ID} — {title} [{status}]
+> **deps:** {comma-separated IDs or "none"}
+> **files:** {comma-separated paths the task may modify}
+> **desc:** {1–4 sentences}
+> **accept:** {concrete acceptance criteria}
+> ```
+>
+> Status values: `pending`, `in-progress`, `done`, `blocked`, `cancelled`.
+>
+> Sub-agents see `desc`, `accept`, and `files` (as the relevant_files block). They do NOT see `deps` or `status`.
+
+## 001 — [first task title] [pending]
+**deps:** none
+**files:** [paths]
+**desc:** [what to build]
+**accept:** [how to know it's done]
+
+## 002 — [second task title] [pending]
+**deps:** 001
+**files:** [paths]
+**desc:** [what to build]
+**accept:** [how to know it's done]
+
+<!-- Add more tasks here. Keep each task small (1–4 files, ~100 lines of diff max). -->
