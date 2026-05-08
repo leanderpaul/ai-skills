@@ -7,6 +7,7 @@ A public collection of reusable AI skills designed to drop into any agent or pla
 | Skill                                                        | Description                                                                                                                                                                                                  | Tags                                                            | Install                   |
 | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------- | ------------------------- |
 | [project-orchestrator](skills/project-orchestrator/SKILL.md) | Turns a multi-task build goal into a stateful orchestration loop: decomposes work into tasks, dispatches each to a scoped sub-agent, applies diffs, and maintains persistent project memory across sessions. | `orchestration` `multi-agent` `long-session` `state-management` | [details](#quick-install) |
+| [repo-memory](skills/repo-memory/SKILL.md)                   | Maintains a compact repo-local state file that any coding agent can read first, refresh incrementally, and use to avoid repeatedly scanning the whole directory.                                             | `state-management` `token-efficiency` `agent-agnostic`          | [details](#quick-install) |
 
 ## Quick Install
 
@@ -17,16 +18,16 @@ Copy the skill's `SKILL.md` into Claude Code's commands directory. Claude Code w
 **Global (available in every project):**
 
 ```bash
-cp skills/project-orchestrator/SKILL.md ~/.claude/commands/project-orchestrator.md
+cp skills/<skill-name>/SKILL.md ~/.claude/commands/<skill-name>.md
 ```
 
 **Project-scoped (available only in the current project):**
 
 ```bash
-cp skills/project-orchestrator/SKILL.md .claude/commands/project-orchestrator.md
+cp skills/<skill-name>/SKILL.md .claude/commands/<skill-name>.md
 ```
 
-After copying, invoke the skill in Claude Code with `/project-orchestrator`.
+After copying, invoke the skill in Claude Code with `/<skill-name>`, such as `/project-orchestrator` or `/repo-memory`.
 
 ### Other platforms
 

@@ -1,0 +1,65 @@
+# Repo State
+
+> Compact agent memory. Read this before scanning the repo. Verify freshness before relying on it.
+
+## Freshness
+
+<!-- script-managed: refresh_repo_memory.py overwrites this section -->
+- Last updated: unknown
+- Root: unknown
+- Git head: unknown
+- Git branch: unknown
+- Dirty files: unknown
+- Dirty fingerprint: unknown
+- Deleted files: unknown
+- Scan: unknown
+
+## Repo Purpose
+
+<!-- preserved across refreshes; safe to edit -->
+- Unknown. Fill after first scan or user clarification.
+
+## Stack And Tools
+
+<!-- script-managed: refresh_repo_memory.py overwrites this section -->
+- Unknown.
+
+## Commands
+
+<!-- script-managed: refresh_repo_memory.py overwrites this section -->
+- Unknown.
+
+## Directory Map
+
+<!-- script-managed: refresh_repo_memory.py overwrites this section -->
+- Unknown.
+
+## Key Files
+
+<!-- script-managed: refresh_repo_memory.py overwrites this section -->
+- Unknown.
+
+## Architecture And Conventions
+
+<!-- preserved across refreshes; safe to edit -->
+- Unknown.
+
+## Current Work
+
+<!-- preserved across refreshes; safe to edit -->
+- Unknown.
+
+## Known Issues
+
+<!-- preserved across refreshes; safe to edit -->
+- None recorded.
+
+## Recently Touched
+
+<!-- script-managed: refresh_repo_memory.py overwrites this section -->
+- None recorded.
+
+## Manual Notes
+
+<!-- preserved across refreshes; safe to edit -->
+- Add stable facts here that scripts should preserve.
