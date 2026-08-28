@@ -12,7 +12,39 @@ A public collection of reusable AI skills designed to drop into any agent or pla
 
 ## Quick Install
 
-### Claude Code
+### Via the `skills` CLI (recommended)
+
+The [`skills`](https://github.com/vercel-labs/skills) CLI installs skills straight from this GitHub repo into any supported agent (Claude Code, Cursor, Codex, Windsurf, Cline, Roo, and more) — no manual copying required.
+
+Install every skill in this repo, letting the CLI detect your agent(s):
+
+```bash
+npx skills add leanderpaul/ai-skills
+```
+
+Install a single skill:
+
+```bash
+npx skills add leanderpaul/ai-skills --skill plan-orchestrator
+```
+
+Useful flags:
+
+- `--skill <name>` — install one or more specific skills by name (comma-separated), or `'*'` for all
+- `--agent <name>` — target a specific agent instead of auto-detecting (use `'*'` for every supported agent), e.g. `--agent claude-code`
+- `--global` / `-g` — install to your user-level agent config instead of the current project
+- `--list` / `-l` — list the skills available in this repo without installing anything
+- `--yes` / `-y` — skip confirmation prompts (useful in CI or scripts)
+
+List what's available without installing:
+
+```bash
+npx skills add leanderpaul/ai-skills --list
+```
+
+This drops the installed skill(s) into the right directory for your agent (for Claude Code, `.claude/skills/<skill-name>/`) and records them in a `skills-lock.json` so `npx skills update` can keep them current later.
+
+### Claude Code (manual)
 
 Copy the skill's `SKILL.md` into Claude Code's commands directory. Claude Code will load it automatically as a slash command.
 
