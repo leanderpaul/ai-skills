@@ -1,6 +1,7 @@
 ---
 name: plan-orchestrator
 description: Orchestrates execution of an already-approved implementation plan by breaking it into tasks, tracking state in a gitignored scratch-pad file, dispatching sonnet or opus sub-agents per task based on complexity, sending each task's diff through a code-review sub-agent with a bounded revise loop, and committing via caveman-commit. Takes an argument of 'serial' (default) or 'parallel' — parallel runs up to 5 tasks concurrently in separate git worktrees and integrates them back via rebase + fast-forward merge. Use whenever the user says "implement the plan", "execute this plan", "build out <approved feature>", "run the orchestrator", "/implement", or invokes /plan-orchestrator, and has a plan document or an already-agreed spec to build from. Do NOT use this for a single small edit — it exists to run multi-task implementations hands-off.
+argument-hint: [path-to-plan-or-plan-text] [serial|parallel]
 ---
 
 # Plan Orchestrator
